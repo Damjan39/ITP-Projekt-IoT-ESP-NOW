@@ -8,8 +8,8 @@
 Systemtechnik (SYT)
 
 ## Gruppe
-Name 1  
-Name 2
+Lena Zangerl
+Damjan Panevski
 
 ---
 
